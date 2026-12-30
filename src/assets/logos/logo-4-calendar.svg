@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>시안 4 - 달력과 체크</title>
+  <rect x="25" y="40" width="150" height="135" rx="16" fill="#5c1680"/>
+  <rect x="25" y="40" width="150" height="34" rx="16" fill="#fcc419"/>
+  <rect x="25" y="60" width="150" height="14" fill="#fcc419"/>
+  <rect x="55" y="25" width="10" height="30" rx="5" fill="#ffffff"/>
+  <rect x="135" y="25" width="10" height="30" rx="5" fill="#ffffff"/>
+  <path d="M65 132 L90 155 L138 110" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>시안 3 - 여행 경로</title>
+  <rect x="10" y="10" width="180" height="180" rx="40" fill="#5c1680"/>
+  <path d="M45 150 C70 110 130 130 150 80 C160 55 150 45 150 45" fill="none" stroke="#fcc419" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <circle cx="45" cy="150" r="14" fill="#fcc419"/>
+  <circle cx="150" cy="50" r="14" fill="#ffffff"/>
+</svg>

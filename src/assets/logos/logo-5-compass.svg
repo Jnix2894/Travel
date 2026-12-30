@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>시안 5 - 나침반</title>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#5c1680" stroke-width="12"/>
+  <circle cx="100" cy="100" r="62" fill="#3d1257"/>
+  <path d="M100 52 L118 100 L100 148 L82 100 Z" fill="#fcc419"/>
+  <path d="M100 52 L118 100 L82 100 Z" fill="#ffffff"/>
+  <circle cx="100" cy="100" r="7" fill="#3d1257"/>
+</svg>

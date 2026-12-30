@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>시안 1 - 종이비행기</title>
+  <circle cx="100" cy="100" r="90" fill="#5c1680"/>
+  <path d="M40 105 L160 60 L125 150 L100 118 Z" fill="#fcc419"/>
+  <path d="M100 118 L160 60 L104 130 Z" fill="#e0a800"/>
+</svg>
